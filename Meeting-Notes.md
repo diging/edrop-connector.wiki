@@ -1,1 +1,0 @@
-So we don't forget and can have agendas.
